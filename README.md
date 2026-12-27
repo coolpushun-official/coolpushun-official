@@ -10,7 +10,7 @@
 ▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▒▒▒░████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒    [>] Languages.Paradigms . [ > in progress < ]
 ▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░    [>] Languages.Classic ... [ MATLAB ]
 ▓▓▓▓▓█▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░    [>] Languages.Quantum ... [ > in progress < ]
-▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒    [>] Languages.Human ..... [ Alatae Mowa (Conlang), EN, NL, UA, RU, PL ]
+▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒    [>] Languages.Human ..... [ Alatae (Conlang), EN, NL, UA, RU, PL ]
 ▓▓▓▓▓▓▓█▓▓▓▓█▓▓▓▒▒▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒    
 ▓█▓▓▓▓▓▓▓▓▓█▓▓▒▒▒░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▒▒▒▒▒▒    [>] Research.Theories ... [ > in progress < ]
 ▓▓▓▓▓▓▓███▓▓▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▒░▒▓▓▓    [>] Research.Fields ..... [ CS, Linguistics, Theology, Design ]
