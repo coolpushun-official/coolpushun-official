@@ -1,12 +1,8 @@
-## Hi there 👋
-<svg xmlns="http://w3.org" width="880" height="440" viewBox="0 0 880 440">
+<svg xmlns="http://w3.org" width="1060" height="515" viewBox="0 0 1060 515">
   <style>
     .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; rx: 10; }
-    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; font-size: 13px; }
-    .art-dark { fill: #484f58; }
-    .art-red { fill: #da3633; }
-    .art-eye { fill: #f0f6fc; }
-    .art-fang { fill: #8b949e; }
+    .ascii { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; font-size: 7.4px; fill: #8b949e; white-space: pre; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; font-size: 13px; white-space: pre; }
     .header { fill: #58a6ff; font-weight: bold; }
     .sep { fill: #484f58; }
     .key { fill: #79c0ff; }
@@ -16,71 +12,81 @@
     .green { fill: #3fb950; }
   </style>
 
-  <rect x="1" y="1" width="878" height="438" class="bg" />
+  <rect x="1" y="1" width="1058" height="513" class="bg" />
 
-  <!-- Left Side: Robotic Serpent ASCII / Vector Terminal Art -->
-  <g class="mono" transform="translate(28, 38)">
-    <text y="0" class="art-dark">          .::/++++++++++\::.</text>
-    <text y="18" class="art-dark">       .:/@@@@@@@@@@@@@@@@@@\:.      </text>
-    <text y="36" class="art-dark">     ./@@@@@@/::::::::::\@@@@@@\.    </text>
-    <text y="54" class="art-dark">    /@@@@@@/   [L2-AHS]   \@@@@@@\   </text>
-    <text y="72" class="art-dark">   |@@@@@@|                |@@@@@@|  </text>
-    <text y="90" class="art-dark">  |@@@@@@@|    <tspan class="art-eye">/######\</tspan>    |@@@@@@@| </text>
-    <text y="108" class="art-dark">  |@@@@@@@|   <tspan class="art-eye">|########|</tspan>   |@@@@@@@| </text>
-    <text y="126" class="art-red">  |#######\____<tspan class="art-eye">\######/</tspan>____/#######| </text>
-    <text y="144" class="art-red">  |################################| </text>
-    <text y="162" class="art-red">   \######/\##############/\######/  </text>
-    <text y="180" class="art-red">    \####/  <tspan class="art-fang">\/</tspan>          <tspan class="art-fang">\/</tspan>  \####/   </text>
-    <text y="198" class="art-dark">     \##/   <tspan class="art-fang">||</tspan>   <tspan class="art-dark">/##\</tspan>   <tspan class="art-fang">||</tspan>   \##/    </text>
-    <text y="216" class="art-dark">      \/         <tspan class="art-dark">|##|</tspan>         \/     </text>
-    <text y="234" class="art-dark">                <tspan class="art-dark">/####\</tspan>               </text>
-    <text y="252" class="art-dark">        .::====<tspan class="art-dark">|######|</tspan>====::.       </text>
-    <text y="270" class="art-dark">      ./@@@@@@@<tspan class="art-dark">\######/</tspan>@@@@@@@\.     </text>
-    <text y="288" class="art-dark">     /@@@@@@@[O]======[O]@@@@@@@\    </text>
-    <text y="306" class="art-dark">    |@@@@@@@@@@@@@@@@@@@@@@@@@@@@|   </text>
-    <text y="324" class="art-dark">    |@@@@@@@@@@@@@@@@@@@@@@@@@@@@|   </text>
-    <text y="342" class="art-dark">     \@@@@@@@@@@@@@@@@@@@@@@@@@@/    </text>
-    <text y="360" class="art-dark">      '========================'     </text>
+  <!-- Left Side: Custom ASCII Portrait -->
+  <g class="ascii" transform="translate(24, 34)">
+    <text y="0">***##*#*#*##########%#%%%%%#####%#%%%%%#%%%%%%%#%%%%%%%%%#%%%%%%%####***********************++++++++</text>
+    <text y="10">*******##*#####################%###%#%%##%%%%%%#%%%#%%%%%%####%######*************************++++++</text>
+    <text y="20">******#######################%%%%%%%%%################################**************************++++</text>
+    <text y="30">*******#####################################%##%%%%%%%%%%%%%%%%%%%%%%#****************************++</text>
+    <text y="40">******#############################%%%%%%%%%%%%%%%%%#*++==+++++++++++++++=========+++***************</text>
+    <text y="50">###########%%%%%%#%%%%%%%%@%###%%##%#%#%%%%%#+++++++++++++++++++++++++++++++++============+++*******</text>
+    <text y="60">######%%%%#%%%%%%%@%@%@@@@%%@@@@@@@@@@@@%%*+++++++++++++++++++++++++++==+======================++***</text>
+    <text y="70">##############%%%%%##%%%%%%%%%%%%%%%%%%#++==+================================--====================+</text>
+    <text y="80">##########%%#%%%%%%%%#%%%%%%%@@%@%%%%+++====================----=+========-----=====----============</text>
+    <text y="90">##################%#%#%%%%%%%%%%%%*++=================------==+==========-----======----============</text>
+    <text y="100">###############%%#%#%%%%%%%%%%%#+++===========-----------==+========================----============</text>
+    <text y="110">#############%####%%%%%%%%%%%*++++===----------------==+============================----============</text>
+    <text y="120">%#%%%@%@@@%%@@%@@@@@%%@@%@%+++++++++++++++++++++===+================================----============</text>
+    <text y="130">%%%%%%%%%%%%%%%@@@%%@@@@*=++++++++++++++++++++=++===================================================</text>
+    <text y="140">#########%%%%%%%%%%%%%*++++++++++++++++++===+=======================================================</text>
+    <text y="150">%%%%%%@@%%%@@%%@@@%%*+++++++++++++++++==++============-----------===================================</text>
+    <text y="160">%%%%%%%@@@@@@@@@@%+=++++++++++++++++=++======--+@@@@@@---------=====================================</text>
+    <text y="170">############%%%#+=++++++++++++++===+=======----@@@@@@@%============================================-</text>
+    <text y="180">#########%%%%%===========++++=====================================================================--</text>
+    <text y="190">########%%%%*=============================================================================-======---</text>
+    <text y="200">@%%#####%%%%*=============================================================================-======---</text>
+    <text y="210">######%%#%%%#===================================================================================----</text>
+    <text y="220">#%%####%%%%%#+===================================================================================---</text>
+    <text y="230">##%#####%%%%%*====*%%%%%%%%*====================-----====================================-========--</text>
+    <text y="240">#%@%###%%%%%%%=*%%%%%%%%%%%@%%#+============--------------=======================-=======-==========</text>
+    <text y="250">%#######%%%%%%%%@%%%%%%%%%%%%%%%%*=#=======--------------================================-==========</text>
+    <text y="260">#######%%%%%%%%%%#%%%%%%%%%%%%%#===#*===---------------========================+++++================</text>
+    <text y="270">%#######%%%%%%@%%#%%%%%%%%#%%%*======---------------========================+++==+=+****============</text>
+    <text y="280">#%%%%####%%%%%%%%%%%%%%%%%%%%+====---------------==========================++==+***=+***=--=========</text>
+    <text y="290">#@%#####%%%%%%%%%%%%%%%%%%%#=+==-------------===============================+++++++=+**+----=**+====</text>
+    <text y="300">###########%%%%%%%%%%%%%%%#+=-===----=====================================+++++++++=+**+=-----*#####</text>
+    <text y="310">##############@@@@@@@@@@@*+--==---===========================-----------====+++++++=+****+-----*###*</text>
+    <text y="320">###############%%%%%%%%*+=-===--====================-====================-==========-==***+=====++++</text>
+    <text y="330">###########%%%%%%%%%%%+=-=+===#%%#*******####%%%%*============================--=====-==+**++*++=+++</text>
+    <text y="340">++++++++++++++++++++++=-=*=-=**+++++++++++++++++++*******+==================--======-==========++=++</text>
+    <text y="350">++++++++++++++++++++==-=*==++++++++++++++++++++++++++++====================++++++++++==+**++=+++++++</text>
+    <text y="360">****************##*+===*==+####*#****##*#**##*****####=====+++++++++++++===============+++++=++==+++</text>
+    <text y="370">****************#**=--=+=+##************************##-===================-----------===+++++++++=++</text>
+    <text y="380">*****************+==*+++=##*************************##+===================================++++++==++</text>
+    <text y="390">****************+==*#++++#***************************##*==========================================++</text>
+    <text y="400">***************==*#*##==+#****************************###+=======================================+++</text>
+    <text y="410">**************=+******+=+#****************************#*==+++++==================================+++</text>
+    <text y="420">+***********+**********=+****************************#*+=+++++++++++++=+========================++++</text>
+    <text y="430">++++********************+***************************#+=++++++++++++++++++======================+++++</text>
+    <text y="440">++++++**********************************************+++++++++++++++++++++++++==================+++++</text>
+    <text y="450">+++++++++*****************************************+++++++++++++++++++++++++=+=+==============+++++++</text>
   </g>
 
   <!-- Right Side: Neofetch System & Researcher Info -->
-  <g class="mono" transform="translate(355, 38)">
+  <g class="mono" transform="translate(495, 42)">
     <text y="0"><tspan class="header">coolpushun</tspan><tspan class="val">@</tspan><tspan class="header">alatae</tspan> <tspan class="sep">---------------------------------</tspan></text>
     
-    <text y="24"><tspan class="key">OS</tspan><tspan class="dots">: ...................... </tspan><tspan class="val">Netherlands / Open Univ. (UK)</tspan></text>
-    <text y="42"><tspan class="key">Uptime</tspan><tspan class="dots">: .................. </tspan><tspan class="val">17 years (92/100 Distinction)</tspan></text>
-    <text y="60"><tspan class="key">Host</tspan><tspan class="dots">: .................... </tspan><tspan class="val">Independent Polymath Researcher</tspan></text>
-    <text y="78"><tspan class="key">Kernel</tspan><tspan class="dots">: .................. </tspan><tspan class="val">RISC / CISC Architecture &amp; Logic</tspan></text>
-    <text y="96"><tspan class="key">ORCID</tspan><tspan class="dots">: ................... </tspan><tspan class="green">0009-0006-4993-050X</tspan></text>
+    <text y="28"><tspan class="key">OS</tspan><tspan class="dots">: ...................... </tspan><tspan class="val">Netherlands / Open Univ. (UK)</tspan></text>
+    <text y="48"><tspan class="key">Uptime</tspan><tspan class="dots">: .................. </tspan><tspan class="val">17 years (92/100 Distinction)</tspan></text>
+    <text y="68"><tspan class="key">Host</tspan><tspan class="dots">: .................... </tspan><tspan class="val">Independent Polymath Researcher</tspan></text>
+    <text y="88"><tspan class="key">Kernel</tspan><tspan class="dots">: .................. </tspan><tspan class="val">RISC / CISC Architecture &amp; Logic</tspan></text>
+    <text y="108"><tspan class="key">ORCID</tspan><tspan class="dots">: ................... </tspan><tspan class="green">0009-0006-4993-050X</tspan></text>
 
-    <text y="126"><tspan class="key">Languages.LowLevel</tspan><tspan class="dots">: ...... </tspan><tspan class="val">ASM (RISC/CISC), Brainf###</tspan></text>
-    <text y="144"><tspan class="key">Languages.Paradigms</tspan><tspan class="dots">: ..... </tspan><tspan class="val">APL, Prolog, Common Lisp, Lua</tspan></text>
-    <text y="162"><tspan class="key">Languages.Classic</tspan><tspan class="dots">: ....... </tspan><tspan class="val">Free Pascal, FreeBASIC, MATLAB</tspan></text>
-    <text y="180"><tspan class="key">Languages.Quantum</tspan><tspan class="dots">: ....... </tspan><tspan class="val">OpenQASM (Goal: 42 Languages)</tspan></text>
-    <text y="198"><tspan class="key">Languages.Human</tspan><tspan class="dots">: ......... </tspan><tspan class="val">Alatae Mowa (Conlang), EN, NL, UK</tspan></text>
+    <text y="144"><tspan class="key">Languages.LowLevel</tspan><tspan class="dots">: ...... </tspan><tspan class="val">ASM (RISC/CISC), Brainf###</tspan></text>
+    <text y="164"><tspan class="key">Languages.Paradigms</tspan><tspan class="dots">: ..... </tspan><tspan class="val">APL, Prolog, Common Lisp, Lua</tspan></text>
+    <text y="184"><tspan class="key">Languages.Classic</tspan><tspan class="dots">: ....... </tspan><tspan class="val">Free Pascal, FreeBASIC, MATLAB</tspan></text>
+    <text y="204"><tspan class="key">Languages.Quantum</tspan><tspan class="dots">: ....... </tspan><tspan class="val">OpenQASM (Goal: 42 Languages)</tspan></text>
+    <text y="224"><tspan class="key">Languages.Human</tspan><tspan class="dots">: ......... </tspan><tspan class="val">Alatae Mowa (Conlang), EN, NL, UK</tspan></text>
 
-    <text y="228"><tspan class="key">Research.Theories</tspan><tspan class="dots">: ....... </tspan><tspan class="val">Base-5 (-N -1 0 1 N), AI Alignment</tspan></text>
-    <text y="246"><tspan class="key">Research.Fields</tspan><tspan class="dots">: ......... </tspan><tspan class="val">CS, Linguistics, Theology, Design</tspan></text>
+    <text y="260"><tspan class="key">Research.Theories</tspan><tspan class="dots">: ....... </tspan><tspan class="val">Base-5 (-N -1 0 1 N), AI Alignment</tspan></text>
+    <text y="280"><tspan class="key">Research.Fields</tspan><tspan class="dots">: ......... </tspan><tspan class="val">CS, Linguistics, Theology, Design</tspan></text>
 
-    <text y="276"><tspan class="header">- Links &amp; Identity</tspan> <tspan class="sep">----------------------------------</tspan></text>
-    <text y="298"><tspan class="key">Alias</tspan><tspan class="dots">: ................... </tspan><tspan class="val">Oleksandr Seka (Coolpushun)</tspan></text>
-    <text y="316"><tspan class="key">Conlang.Site</tspan><tspan class="dots">: ............ </tspan><tspan class="val">alatae.neocities.org</tspan></text>
-    <text y="334"><tspan class="key">Email</tspan><tspan class="dots">: ................... </tspan><tspan class="val">coolpushun@tuta.io</tspan></text>
-    <text y="352"><tspan class="key">Featured.Repo</tspan><tspan class="dots">: ........... </tspan><tspan class="accent">assembled-brainf###</tspan> <tspan class="sep">(Virtual RISC)</tspan></text>
+    <text y="316"><tspan class="header">- Links &amp; Identity</tspan> <tspan class="sep">----------------------------------</tspan></text>
+    <text y="342"><tspan class="key">Alias</tspan><tspan class="dots">: ................... </tspan><tspan class="val">Oleksandr Seka (Coolpushun)</tspan></text>
+    <text y="362"><tspan class="key">Conlang.Site</tspan><tspan class="dots">: ............ </tspan><tspan class="val">alatae.neocities.org</tspan></text>
+    <text y="382"><tspan class="key">Email</tspan><tspan class="dots">: ................... </tspan><tspan class="val">coolpushun@tuta.io</tspan></text>
+    <text y="402"><tspan class="key">Featured.Repo</tspan><tspan class="dots">: ........... </tspan><tspan class="accent">assembled-brainf###</tspan> <tspan class="sep">(Virtual RISC)</tspan></text>
   </g>
 </svg>
-
-<!--
-**coolpushun-official/coolpushun-official** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
