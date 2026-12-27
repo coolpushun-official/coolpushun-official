@@ -29,6 +29,7 @@
 ▒▒▒▒▒▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
 
 [-] >[ coolpushun@github ]< ----------------------------------------
+
 [>] OS >................< [ Netherlands / The Open University (UK) ]
 [>] Uptime >............< [ 17 years old ]
 [>] Host >..............< [ Independent Young Polymath ]
